@@ -10,6 +10,7 @@
 
   // A. 첫 화면 빠른 버튼 — 분야(area) 또는 한국어 업무(ko)
   const QUICK = [
+    { id: "hot", label: "요즘 뜨는", icon: "🔥" },
     { id: "marketing", label: "광고·마케팅", icon: "📣" },
     { id: "script", label: "대본·기획", icon: "🎙️" },
     { id: "writing", label: "작문", icon: "✍️" },
@@ -22,7 +23,7 @@
   try { favs = new Set(JSON.parse(localStorage.getItem("sab-favs") || "[]")); } catch (e) {}
   const saveFavs = () => { try { localStorage.setItem("sab-favs", JSON.stringify([...favs])); } catch (e) {} };
 
-  const state = { q: "", area: null, ko: false, source: "전체", installed: false, fav: false };
+  const state = { q: "", area: null, ko: false, hot: false, source: "전체", installed: false, fav: false };
   const quiz = { out: null, env: null, pay: null };
 
   const ALIAS = {
@@ -50,17 +51,23 @@
   function matches(s) {
     if (state.area && !s.areas.includes(state.area)) return false;
     if (state.ko && !s.korean) return false;
+    if (state.hot && !isHot(s)) return false;
     if (state.source !== "전체" && s.source !== state.source) return false;
     if (state.installed && !s.installed) return false;
     if (state.fav && !favs.has(s.id)) return false;
     return textMatch(s, state.q);
   }
 
+  const fmtStars = n => n >= 10000 ? (n / 10000).toFixed(1).replace(/\.0$/, "") + "만" : n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "천" : String(n);
+  // 가장 최근 '요즘 뜨는' 회차만 🔥, 지난 회차는 별 개수만
+  const LATEST_TREND = DATA.skills.filter(s => s.trending).map(s => s.batch).sort().pop() || "";
+  const isHot = s => s.trending && s.batch === LATEST_TREND;
   function badges(s) {
     return `<span class="badge ${srcClass(s)}">${esc(s.source)}</span>
       ${s.installed ? `<span class="badge inst">✓ 설치됨</span>` : ""}
       ${s.korean ? `<span class="badge ko">한국어 친화</span>` : ""}
       ${s.lowstar ? `<span class="badge low">별 적음</span>` : ""}
+      ${isHot(s) ? `<span class="badge hot">🔥 요즘 뜨는${s.stars ? " · ★" + fmtStars(s.stars) : ""}</span>` : s.stars ? `<span class="badge">★ ${fmtStars(s.stars)}</span>` : ""}
       ${s.origin === "gemini" ? `<span class="badge gem">제미나이 수집</span>` : ""}`;
   }
 
@@ -82,9 +89,9 @@
   const sortSkills = list => list.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
 
   function renderQuick() {
-    const n = id => id === "ko" ? DATA.skills.filter(s => s.korean).length : DATA.skills.filter(s => s.areas.includes(id)).length;
+    const n = id => id === "ko" ? DATA.skills.filter(s => s.korean).length : id === "hot" ? DATA.skills.filter(isHot).length : DATA.skills.filter(s => s.areas.includes(id)).length;
     $("#quick").innerHTML = QUICK.map(q => {
-      const on = q.id === "ko" ? state.ko : state.area === q.id;
+      const on = q.id === "ko" ? state.ko : q.id === "hot" ? state.hot : state.area === q.id;
       return `<button class="qbtn ${on ? "is-on" : ""}" data-quick="${q.id}">${q.icon} ${esc(q.label)} <small>${n(q.id)}</small></button>`;
     }).join("");
     $("#tags").innerHTML = TAGS.map(t => `<button data-tag="${esc(t)}">#${esc(t)}</button>`).join("");
@@ -112,7 +119,8 @@
     return RECIPES.map(r => [r, score(r)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).map(x => x[0]);
   }
   function renderGrid() {
-    const list = sortSkills(DATA.skills.filter(matches));
+    const found = DATA.skills.filter(matches);
+    const list = state.hot ? found.sort((a, b) => (b.stars || 0) - (a.stars || 0)) : sortSkills(found);
     $("#grid").innerHTML = list.map(card).join("");
     $("#empty").hidden = list.length > 0;
     $("#count").textContent = `${list.length}개 표시`;
@@ -221,13 +229,14 @@
     DATA.skills.filter(s => s.batch).forEach(s => (groups[s.batch] = groups[s.batch] || []).push(s));
     const keys = Object.keys(groups).sort().reverse();
     $("#batches").innerHTML = keys.length ? keys.map(k => {
-      const list = sortSkills(groups[k]);
+      const hot = k.endsWith("-trend");
+      const list = hot ? groups[k].sort((a, b) => (b.stars || 0) - (a.stars || 0)) : sortSkills(groups[k]);
       const cnt = {};
       list.forEach(s => cnt[s.areas[0]] = (cnt[s.areas[0]] || 0) + 1);
       const by = Object.entries(cnt).sort((a, b) => b[1] - a[1]).map(([a, n]) => `${AREA[a]?.name || a} ${n}`).join(" · ");
       const s0 = list[0];
       const rm = k.match(/^\d{4}-\d{2}-\d{2}-(\d+)$/);
-      const title = rm ? `${s0.batch_date || k.slice(0, 10)} · ${+rm[1]}회차` : `${s0.batch_date || ""} · 카톡 메모에서`;
+      const title = hot ? `🔥 ${s0.batch_date || k.slice(0, 10)} · 요즘 뜨는 스킬 (GitHub 별 많은 순)` : rm ? `${s0.batch_date || k.slice(0, 10)} · ${+rm[1]}회차` : `${s0.batch_date || ""} · 카톡 메모에서`;
       return `<section class="batch"><div class="batch-head"><h3>${esc(title)}</h3><span>${list.length}개 · ${esc(by)}${s0.batch_by ? " · " + esc(s0.batch_by) : ""}</span></div>
         <div class="grid">${list.map(card).join("")}</div></section>`;
     }).join("") : `<p class="empty">아직 수집 회차가 없어요.</p>`;
@@ -274,12 +283,13 @@
     if (el.closest(".opts")) { const q = el.closest(".opts").dataset.q; quiz[q] = quiz[q] === d.v ? null : d.v; renderQuiz(); return; }
     if (d.open) { openDetail(d.open); return; }
     if (d.quick) {
-      if (d.quick === "ko") { state.ko = !state.ko; state.area = null; }
-      else { state.area = state.area === d.quick ? null : d.quick; state.ko = false; }
+      if (d.quick === "ko") { state.ko = !state.ko; state.area = null; state.hot = false; }
+      else if (d.quick === "hot") { state.hot = !state.hot; state.area = null; state.ko = false; }
+      else { state.area = state.area === d.quick ? null : d.quick; state.ko = false; state.hot = false; }
       refresh(); $("#areas").scrollIntoView({ behavior: "smooth", block: "start" }); return;
     }
-    if (d.tag) { state.q = d.tag; $("#q").value = d.tag; state.area = null; state.ko = false; refresh(); return; }
-    if (d.area !== undefined) { state.area = d.area || null; state.ko = false; refresh(); return; }
+    if (d.tag) { state.q = d.tag; $("#q").value = d.tag; state.area = null; state.ko = false; state.hot = false; refresh(); return; }
+    if (d.area !== undefined) { state.area = d.area || null; state.ko = false; state.hot = false; refresh(); return; }
     if (d.src) { state.source = d.src; renderSources(); renderGrid(); return; }
     if (d.view) { setView(d.view); return; }
     if (d.recipe) { closeDetail(); setView("recipes"); setTimeout(() => document.getElementById("recipe-" + d.recipe)?.scrollIntoView({ behavior: "smooth", block: "start" }), 30); return; }

@@ -83,6 +83,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .badge.src-mine { background: var(--accent); color: #fff; }
 .badge.inst { background: var(--ok-soft); color: var(--ok); }
 .badge.gem { background: #e7e6ff; color: #4b44c9; }
+.badge.hot { background: #ffe4d6; color: #c2410c; }
 .card h3 { margin: 2px 0 0; font-size: 17px; letter-spacing: -.02em; word-break: break-word; }
 .card .by { font-size: 12px; color: var(--ink-3); margin-top: -6px; }
 .card p { margin: 0; color: var(--ink-2); font-size: 14px; flex: 1; }

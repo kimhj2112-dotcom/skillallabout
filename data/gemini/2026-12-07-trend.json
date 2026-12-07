@@ -1,0 +1,503 @@
+{
+ "collected_by": "Claude (GitHub 인기 검색)",
+ "collected_at": "2026-12-07",
+ "kind": "trending",
+ "how": "python tools/find_trending.py — 최근 90일 안에 만든 저장소 중 별 많은 순, SKILL.md 확인",
+ "skills": [
+  {
+   "name": "forma",
+   "author": "wrong-nebula",
+   "url": "https://github.com/wrong-nebula/forma",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code"
+   ],
+   "purpose": "가벼운 3D 모델링 엔진으로 3D 모델 생성·수정·렌더·내보내기",
+   "example": "책상 위 연필꽂이 3D 모델 만들어서 STL로 내보내 줘",
+   "stars": 11148,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · GPL-3.0 라이선스"
+  },
+  {
+   "name": "ub-mode",
+   "author": "Uncle Bob (Robert C. Martin)",
+   "url": "https://github.com/unclebob/ub-mode",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 코딩",
+   "areas": [
+    "code"
+   ],
+   "purpose": "'일단 동작 → 제대로 → 관례 따르기' 원칙으로 코드 작성·수정",
+   "example": "/ub-mode 로 이 함수 리팩터링해 줘",
+   "stars": 9279,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 『클린 코드』 저자의 스킬"
+  },
+  {
+   "name": "huashu-art-motion",
+   "author": "alchaincyf",
+   "url": "https://github.com/alchaincyf/huashu-art-motion",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "design"
+   ],
+   "purpose": "36가지 예술 화풍과 9가지 해설 문법으로 그림을 움직이는 애니메이션 제작",
+   "example": "고흐 화풍으로 '별이 빛나는 밤' 해설 애니메이션 만들어 줘",
+   "stars": 8339,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 설명 중국어"
+  },
+  {
+   "name": "onetake",
+   "author": "feitangyuan",
+   "url": "https://github.com/feitangyuan/onetake",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "컷 없이 한 번에 이어지는 10~60초 제품 홍보 모션 영상 제작",
+   "example": "우리 앱 기능 소개를 원테이크 20초 영상으로 만들어 줘",
+   "stars": 4915,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "teardown",
+   "author": "elvarofficial",
+   "url": "https://github.com/elvarofficial/teardown",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 학습",
+   "areas": [
+    "learn",
+    "design"
+   ],
+   "purpose": "엔진·기어박스 등 기계를 분해해 볼 수 있는 3D 시뮬레이터 HTML 제작",
+   "example": "자동차 엔진이 어떻게 움직이는지 분해해 볼 수 있는 3D 페이지 만들어 줘",
+   "stars": 4723,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "papercraft",
+   "author": "xikhar",
+   "url": "https://github.com/xikhar/papercraft/tree/main/skills/papercraft",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "video"
+   ],
+   "purpose": "팝업북 종이공예 스타일의 웹페이지·게임·애니메이션·릴스 제작",
+   "example": "우리 동네 소개를 팝업북 스타일 세로 릴스로 만들어 줘",
+   "stars": 3429,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "cinecode",
+   "author": "sarpstar",
+   "url": "https://github.com/sarpstar/cinecode",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "script",
+    "marketing"
+   ],
+   "purpose": "코드로 단편영화·광고·뮤직비디오·유튜브 영상을 같이 만들기",
+   "example": "30초짜리 카페 광고 영상 초안부터 같이 만들어 줘",
+   "stars": 3383,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "pinky",
+   "author": "DIYgod",
+   "url": "https://github.com/DIYgod/pinky",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 자동화",
+   "areas": [
+    "automation"
+   ],
+   "purpose": "내가 지켜보고 승인하는 상태로 AI가 내 아이폰·안드로이드 폰 조작",
+   "example": "내 폰에서 알람 앱 열고 내일 아침 7시 알람 맞춰 줘",
+   "stars": 3203,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · Pinky 앱 설치 필요 · 위험한 단계는 사용자 승인"
+  },
+  {
+   "name": "unslop-anything",
+   "author": "erkamyaman",
+   "url": "https://github.com/erkamyaman/unslop-anything/tree/main/skills/unslop-anything",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code"
+   ],
+   "purpose": "모바일·웹 앱의 AI 티 나는 템플릿 UI·UX를 찾아 고치기",
+   "example": "이 Flutter 앱 화면 AI가 만든 티 안 나게 고쳐 줘",
+   "stars": 3180,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "anidoodle",
+   "author": "alexgreensh",
+   "url": "https://github.com/alexgreensh/anidoodle",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "video"
+   ],
+   "purpose": "32가지 화풍의 일러스트·애니메이션·해설 영상을 코드로 제작",
+   "example": "손그림 느낌으로 '물의 순환' 설명 애니메이션 만들어 줘",
+   "stars": 2845,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "claude-animation-skills",
+   "author": "artemnovitckii",
+   "url": "https://github.com/artemnovitckii/claude-animation-skills",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "촬영 없이 로우폴리·복셀·3D 카툰 등 릴스용 애니메이션 만드는 11개 스킬",
+   "example": "신제품이 부품별로 분해되는 3D 릴스 애니메이션 만들어 줘",
+   "stars": 2112,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 11개 스킬 묶음"
+  },
+  {
+   "name": "motionmaxxing",
+   "author": "Tejashmakwana",
+   "url": "https://github.com/Tejashmakwana/motionmaxxing",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "AI 티 나는 영상을 전문 모션 디자이너급 홍보·광고 영상으로 다듬기",
+   "example": "이 출시 영상 모션디자이너가 만든 것처럼 다시 연출해 줘",
+   "stars": 2016,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "awwwards",
+   "author": "juliobsz",
+   "url": "https://github.com/juliobsz/skills/tree/main/awwwards",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code"
+   ],
+   "purpose": "한 줄 요청으로 어워드 수상작 수준의 웹사이트 제작",
+   "example": "'내 이름은 현진' 포트폴리오 사이트 수상작급으로 만들어 줘",
+   "stars": 1812,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 심사용 jury 스킬도 같은 저장소에 있음"
+  },
+  {
+   "name": "kubai-icons",
+   "author": "kubai087",
+   "url": "https://github.com/kubai087/kubai-icons",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design"
+   ],
+   "purpose": "한 가지 스타일로 통일된 움직이는 아이콘 세트 그리기",
+   "example": "우리 앱 메뉴 아이콘 8개 같은 스타일로 만들어 줘",
+   "stars": 1812,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 설명 중국어"
+  },
+  {
+   "name": "cinetic",
+   "author": "Leonxlnx",
+   "url": "https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "제품 출시 영상·티저·로고 리빌 등 고급 모션 영상 제작",
+   "example": "새 기능 업데이트 소개 티저 영상 15초 만들어 줘",
+   "stars": 1714,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "motion-graphics",
+   "author": "Barty-Bart",
+   "url": "https://github.com/Barty-Bart/motion-graphics",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "소프트웨어 제품 데모 영상(45~90초)을 음악까지 넣어 MP4로 제작",
+   "example": "우리 웹앱 사용법 데모 영상 1분짜리 만들어 줘",
+   "stars": 1711,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 6개 스킬 묶음"
+  },
+  {
+   "name": "motion-video-kit",
+   "author": "echris6",
+   "url": "https://github.com/echris6/motion-video-kit",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 마케팅",
+   "areas": [
+    "marketing",
+    "video"
+   ],
+   "purpose": "실제 업체용 고급 짧은 광고 영상 기획·제작·품질 점검",
+   "example": "동네 인테리어 업체 30초 광고 영상 기획부터 해 줘",
+   "stars": 1500,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · AI 영상 생성 도구에 별도 비용 들 수 있음"
+  },
+  {
+   "name": "bestpaper-writing",
+   "author": "gulucaptain",
+   "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/tree/main/skills/bestpaper-writing",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 작문",
+   "areas": [
+    "writing",
+    "research"
+   ],
+   "purpose": "수상 논문 60편을 바탕으로 논문 제목·초록·서론·방법·실험 작성",
+   "example": "내 실험 결과로 논문 초록이랑 서론 초안 써 줘",
+   "stars": 1497,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 영어 논문용 (AI·컴퓨터비전 분야)"
+  },
+  {
+   "name": "claude-video-effects",
+   "author": "Vibha-Ramprakash",
+   "url": "https://github.com/Vibha-Ramprakash/claude-video-effects",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video"
+   ],
+   "purpose": "얼굴 나오는 영상에 56가지 효과(스포트라이트·자막 벽·댓글창 등) 입히기",
+   "example": "이 셀카 영상에 /effects spotlight 효과 넣어 줘",
+   "stars": 1375,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "ste80-humanizer",
+   "author": "Dodaios",
+   "url": "https://github.com/Dodaios/ste80-humanizer",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 작문",
+   "areas": [
+    "writing"
+   ],
+   "purpose": "AI 티 나는 영어 문장을 명확하고 사람이 쓴 글처럼 고쳐 쓰기",
+   "example": "이 영어 이메일 AI 티 안 나게 고쳐 줘",
+   "stars": 1336,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 영어 글 전용"
+  },
+  {
+   "name": "dashboard-design",
+   "author": "abdiraimov-otabek",
+   "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill/tree/main/skills/dashboard-design",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "data"
+   ],
+   "purpose": "KPI 카드·차트·필터 등 깔끔하고 정직한 대시보드 화면 디자인",
+   "example": "판매 기록으로 월별 매출 대시보드 화면 만들어 줘",
+   "stars": 1320,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "antialgorithm",
+   "author": "mankidev",
+   "url": "https://github.com/mankidev/antialgorithm",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 마케팅",
+   "areas": [
+    "marketing",
+    "design",
+    "writing"
+   ],
+   "purpose": "이름·아이디어·포스터 등에서 AI의 무난한 첫 답을 피하고 색다른 안 제시",
+   "example": "뻔하지 않은 빵집 이름 10개 지어 줘",
+   "stars": 1280,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "ghost-editor",
+   "author": "kurbaitaev",
+   "url": "https://github.com/kurbaitaev/ghost-editor",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "automation"
+   ],
+   "purpose": "폰으로 찍은 말하는 영상을 잘라·다듬어 세로 릴스/쇼츠로 완성",
+   "example": "이 촬영본에서 버벅인 부분 빼고 자막 넣어서 쇼츠로 만들어 줘",
+   "stars": 1158,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 19가지 편집 스타일"
+  },
+  {
+   "name": "visualize",
+   "author": "Aaryan1524",
+   "url": "https://github.com/Aaryan1524/Visualize",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 학습",
+   "areas": [
+    "learn",
+    "design"
+   ],
+   "purpose": "한 줄 요청으로 단계별 음성 안내 시각 설명 만들기",
+   "example": "정렬 알고리즘이 어떻게 동작하는지 단계별로 보여 줘",
+   "stars": 1146,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "unslop-ui",
+   "author": "felipebasurto",
+   "url": "https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "writing"
+   ],
+   "purpose": "웹·대시보드의 AI 티 나는 문구·장식·차트 군더더기 걷어내기",
+   "example": "이 랜딩페이지 문구랑 장식 AI 티 나는 거 정리해 줘",
+   "stars": 1111,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "seo-suite",
+   "author": "everyinfra",
+   "url": "https://github.com/everyinfra/seo-skills/tree/main/skills/seo-suite",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 마케팅",
+   "areas": [
+    "marketing",
+    "research"
+   ],
+   "purpose": "키워드 조사·검색 의도·메타 설명·사이트맵·AI 검색 노출까지 SEO 작업",
+   "example": "내 블로그 SEO 점검하고 글 제목·메타 설명 고쳐 줘",
+   "stars": 1102,
+   "trending": true,
+   "note": "Claude가 2026-12-07 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 설명 중국어 · 사이트 파일 수정은 브랜치에서"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "day-trader-skill / trader-skill",
+   "url": "https://github.com/Jakeschincariol/day-trader-skill",
+   "reason": "투자 매매 자동화 — 손실 위험, 사이트 분야와 안 맞음"
+  },
+  {
+   "name": "trader-skill",
+   "url": "https://github.com/Jakeschincariol/trader-skill",
+   "reason": "투자 매매 자동화"
+  },
+  {
+   "name": "ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "reason": "선정적 의상 참고 자료 포함"
+  },
+  {
+   "name": "universal-modder",
+   "url": "https://github.com/rehan-remade/universal-modder",
+   "reason": "게임 리버스엔지니어링·디컴파일 — 이용약관 위반 소지"
+  },
+  {
+   "name": "leanrea",
+   "url": "https://github.com/aicodeking/leanrea",
+   "reason": "프로그램 리버스엔지니어링 — 일반 사용자용 아님"
+  },
+  {
+   "name": "REA-Prompts",
+   "url": "https://github.com/JoasASantos/REA-Prompts",
+   "reason": "프로그램 복제·분해용"
+  },
+  {
+   "name": "awesome-reverse-engineered",
+   "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
+   "reason": "리버스엔지니어링 도구 모음"
+  },
+  {
+   "name": "reanimate",
+   "url": "https://github.com/NiazMorshed2007/reanimate",
+   "reason": "남의 사이트·애니메이션을 그대로 복제"
+  },
+  {
+   "name": "vapi-network",
+   "url": "https://github.com/vAPI-Network/vapi-network",
+   "reason": "암호화폐 결제 클라이언트"
+  },
+  {
+   "name": "digital-human-koubo",
+   "url": "https://github.com/andyhuo520/digital-human-koubo",
+   "reason": "사진 한 장으로 말하는 사람 영상 — 딥페이크 악용 우려, 중국 서비스 의존"
+  },
+  {
+   "name": "sapper-v2",
+   "url": "https://github.com/N1nEmAn/sapper-v2",
+   "reason": "무인 해킹(침투 테스트) 도구 — 일반 사용자용 아님"
+  },
+  {
+   "name": "terminal-mac",
+   "url": "https://github.com/govijr/terminal-mac",
+   "reason": "macOS 실행 — 라이선스 문제 소지"
+  },
+  {
+   "name": "arena-skill",
+   "url": "https://github.com/Jakeschincariol/arena-skill",
+   "reason": "하위 에이전트 100개 실행 — 사용량 소모 과다"
+  },
+  {
+   "name": "100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "reason": "과장 홍보, 검증 어려움"
+  },
+  {
+   "name": "AnyModelBot / nanoMuse / opengame / artideck / hatchzip",
+   "url": "https://github.com/modelflare-ai/AnyModelBot",
+   "reason": "스킬이 아니라 앱 — SKILL.md는 내부 개발용"
+  },
+  {
+   "name": "yomiyasu",
+   "url": "https://github.com/nanaism/yomiyasu",
+   "reason": "일본어 전용"
+  }
+ ]
+}

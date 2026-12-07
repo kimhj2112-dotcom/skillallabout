@@ -315,7 +315,9 @@ def main():
                               "제미나이 수집 단계에서 주소를 찾아 data/gemini/ 파일에 url을 채우면 설치 방법이 자동으로 생깁니다."],
                     "commands": []})
             g.setdefault("author", "미확인"); g.setdefault("purpose", ""); g.setdefault("note", "")
-            g["origin"] = "gemini"
+            g["origin"] = "trending" if g.get("trending") or extra.get("kind") == "trending" else "gemini"
+            if g["origin"] == "trending":
+                g["trending"] = True
             by_key[key] = g; skills.append(g)
 
     # 설치 탭 · 배지
@@ -325,6 +327,7 @@ def main():
         s["korean"] = bool(KO.search(text))
         s["lowstar"] = "별 적음" in s.get("note", "")
         s.setdefault("batch", "")
+        s.setdefault("trending", False)
 
     # id 중복 방지
     seen = {}

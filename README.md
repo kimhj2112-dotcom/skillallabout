@@ -13,6 +13,7 @@
 ## 스킬 추가하기
 1. 구글 시트에 행 추가 후 CSV로 내보내 `data/skills_source.csv` 교체, 또는
 2. 제미나이 수집 결과를 `data/gemini/` 에 JSON으로 저장 (형식: `docs/GEMINI_TASK.md`)
-3. `python tools/build_skills.py`
+3. 요즘 뜨는 스킬: `python tools/find_trending.py` 로 후보를 찾고 골라서 `data/gemini/YYYY-MM-DD-trend.json` 에 저장
+4. `python tools/build_skills.py`
 
 계획과 역할 분담은 [docs/PLAN.md](docs/PLAN.md).

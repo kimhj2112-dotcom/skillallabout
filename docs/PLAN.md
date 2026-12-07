@@ -65,6 +65,9 @@
 - [ ] 옵시디언 볼트 프로젝트 노트에 링크 연결
 
 ### 5단계 — 운영 (매주)
+- [x] 🔥 요즘 뜨는 스킬 1회차 (2026-11-29, 27개) — `data/gemini/2026-11-29-trend.json`
+- [x] 🔥 요즘 뜨는 스킬 2회차 (2026-12-07, 26개) — `data/gemini/2026-12-07-trend.json` · 첫 화면 🔥 버튼은 가장 최근 회차만, 지난 회차는 ★ 배지만
+- [ ] 매주 1회 요즘 뜨는 스킬 갱신: `python tools/find_trending.py` → 후보(`data/trending_candidates.json`)에서 골라 `data/gemini/YYYY-MM-DD-trend.json` 작성 (항목에 `stars` 숫자, 파일에 `"kind": "trending"`) → 빌드 → 푸시
 - [ ] 매주 1회 제미나이 수집 회차 추가 → 빌드 → 푸시
 - [ ] 직접 만든 스킬(resale-listing 등)은 '내 스킬'로 시트에 추가
 - [ ] 깨진 링크·오래된 스킬 정리
@@ -90,6 +93,7 @@ skillallabout/
 ## 5. 자주 쓰는 명령
 
 ```bash
+python tools/find_trending.py       # 요즘 뜨는 스킬 후보 찾기 (gh 로그인 필요)
 python tools/build_skills.py        # 데이터 다시 만들기
 python -m http.server 8000          # 내 컴퓨터에서 미리보기 → http://localhost:8000
 git add . && git commit -m "스킬 추가" && git push
