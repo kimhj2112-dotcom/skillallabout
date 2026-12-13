@@ -7715,6 +7715,41 @@
    "trending": false
   },
   {
+   "id": "uploadskill",
+   "name": "uploadskill",
+   "author": "현진 (Claude와 작성, 2026-12-13)",
+   "url": "",
+   "note": "GitHub 없음 — 이 PC의 ~/.claude/skills/uploadskill (allaboutdeploy 배포 에이전트가 올릴 때마다 자동 갱신)",
+   "source": "내 스킬",
+   "group": "자동화",
+   "areas": [
+    "automation",
+    "video",
+    "marketing"
+   ],
+   "purpose": "allaboutdeploy 배포 에이전트용 빠른 업로드 방식. 유튜브 스튜디오·인스타 릴스의 검증된 셀렉터와 단계 순서, 시간 낭비 함정(ego 창 혼선·백그라운드 탭·썸네일 인증)을 정리. 한 화면=스크립트 1개, 선택 항목 2번 실패 시 건너뛰기. 올린 뒤 플랫폼별 레퍼런스를 스스로 고쳐 새 플랫폼이 계속 추가됨",
+   "example": "allaboutdeploy에서 이 영상 유튜브랑 인스타에 올려 줘 (uploadskill 방식으로)",
+   "installed": true,
+   "install": {
+    "type": "mine",
+    "label": "이 PC에 설치됨",
+    "steps": [
+     "이 PC의 Claude Code 스킬 폴더(~/.claude/skills/)에 설치되어 있어요.",
+     "Paseo로 실행되는 에이전트도 쓰도록 ~/.claude-paseo/skills/ 에 같은 폴더가 연결(junction)되어 있어요.",
+     "다른 컴퓨터에서 쓰려면 스킬 폴더를 그 컴퓨터의 ~/.claude/skills/ 에 복사하세요."
+    ],
+    "commands": [
+     "explorer %USERPROFILE%\\.claude\\skills\\uploadskill"
+    ],
+    "tabs": []
+   },
+   "origin": "sheet",
+   "korean": false,
+   "lowstar": false,
+   "batch": "",
+   "trending": false
+  },
+  {
    "name": "pstack",
    "author": "미확인",
    "url": "",
@@ -14313,6 +14348,46 @@
    "origin": "trending",
    "korean": false,
    "lowstar": false
+  },
+  {
+   "name": "slop-rewrite",
+   "author": "byungjunjang",
+   "url": "https://github.com/byungjunjang/slop-rewrite",
+   "source": "커뮤니티",
+   "group": "작문 · 한국어 윤문",
+   "areas": [
+    "writing",
+    "docs"
+   ],
+   "purpose": "AI가 쓴 한국어 초안의 AI 티를 덜고, 원칙·문체 가이드·내 취향 세 층위로 다시 쓰는 윤문 스킬. 업무 글·학술 글·개조식 보고서를 다루고, 원본은 두고 결과(.taste)와 작업 기록을 따로 남김. 내 글로 문체 가이드(styleguide-builder), 코멘트로 취향 규칙(taste-builder)을 만들 수 있음",
+   "example": "이 보고서 초안 윤문해 줘. AI 티 빼고 토스 문체로",
+   "stars": 120,
+   "note": "Claude가 2026-12-10 저장소에서 SKILL.md 확인 · MIT 라이선스 · Python 3 필요 · 저장소 전체(원칙·문체 가이드·취향 폴더)를 쓰므로 스킬 폴더만 복사하면 안 되고, 클론한 뒤 전역 진입 스킬을 등록해야 함",
+   "install": {
+    "type": "global",
+    "label": "클론 + 전역 등록",
+    "steps": [
+     "Claude Code에서 아래 첫 번째 문장을 그대로 붙여 넣으면 클론과 전역 등록을 알아서 해 줍니다 (사진 속 방법).",
+     "직접 하려면: 저장소를 원하는 곳에 클론합니다 (Python 3 필요).",
+     "~/.claude/skills/slop-rewrite/SKILL.md 를 만들고, 본체(<클론 경로>/.claude/skills/slop-rewrite/SKILL.md)를 읽고 따르라고 적습니다. 내용 예시는 저장소 README '처음 쓰는 분께' 4번에 있어요.",
+     "Windows는 ~/.claude/skills 대신 %USERPROFILE%\\.claude\\skills 입니다.",
+     "클론한 폴더 안에서만 쓸 거라면 전역 등록 없이 그 폴더를 Claude Code로 열기만 해도 됩니다."
+    ],
+    "commands": [
+     "https://github.com/byungjunjang/slop-rewrite 이 깃허브 저장소를 현재 폴더에 클론하고, 다른 프로젝트에서도 쓸 수 있게 전역 스킬로 등록해 줘.",
+     "git clone https://github.com/byungjunjang/slop-rewrite.git"
+    ],
+    "tabs": []
+   },
+   "batch": "2026-12-10-photo",
+   "batch_date": "2026-12-10",
+   "batch_by": "현진 (영상 화면 사진, 2026-12-10)",
+   "id": "slop-rewrite",
+   "installed": false,
+   "origin": "gemini",
+   "korean": true,
+   "lowstar": false,
+   "trending": false
   }
  ]
 }

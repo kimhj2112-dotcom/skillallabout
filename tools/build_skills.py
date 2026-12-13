@@ -134,6 +134,7 @@ INFO = {
  "awesome-claude-skills (BehiSecc)": (["meta"], "문서·미디어 분야 스킬만 추려 줘"),
  "awesome-agent-skills (VoltAgent)": (["meta"], "공식 개발팀 스킬 중 마케팅용만 골라 줘"),
  "resale-listing": (["automation", "marketing"], "(사진 3장 첨부) 이거 당근에 팔 거야"),
+ "uploadskill": (["automation", "video", "marketing"], "allaboutdeploy에서 이 영상 유튜브랑 인스타에 올려 줘 (uploadskill 방식으로)"),
  "artifact-emulator": (["design", "meta"], "방금 만든 페이지 실제로 어떻게 보이는지 확인해 줘"),
  "built-in-browser": (["automation"], "내장 브라우저로 이 사이트 들어가서 공지 읽어 줘"),
  "chrome-browser": (["automation"], "내 크롬에서 이 쇼핑몰 장바구니 확인해 줘"),
@@ -159,6 +160,12 @@ GH = re.compile(r"https://github\.com/([^/]+)/([^/]+)(?:/tree/[^/]+/(.*))?")
 def install_for(name, url, source):
     """설치 방법을 단계 목록 + 복사용 명령으로 만든다."""
     if not url.startswith("http"):
+        if "이 PC" in url:
+            return {"type": "mine", "label": "이 PC에 설치됨",
+                    "steps": ["이 PC의 Claude Code 스킬 폴더(~/.claude/skills/)에 설치되어 있어요.",
+                              "Paseo로 실행되는 에이전트도 쓰도록 ~/.claude-paseo/skills/ 에 같은 폴더가 연결(junction)되어 있어요.",
+                              "다른 컴퓨터에서 쓰려면 스킬 폴더를 그 컴퓨터의 ~/.claude/skills/ 에 복사하세요."],
+                    "commands": ["explorer %USERPROFILE%\\.claude\\skills\\" + name]}
         if "내 Claude 계정" in url or source == "내 스킬":
             return {"type": "mine", "label": "내 계정에 있음",
                     "steps": ["이미 내 Claude 계정 스킬에 저장되어 있어요.",
