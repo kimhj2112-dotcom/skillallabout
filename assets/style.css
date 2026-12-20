@@ -227,3 +227,60 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .qbtn { flex-shrink: 0; padding: 10px 14px; font-size: 15px; }
   .tab { flex: 0 0 auto; padding: 7px 10px; font-size: 13px; }
 }
+
+/* 스마트폰: 글자 키우기 */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (max-width: 640px) {
+  body { font-size: 17px; line-height: 1.65; }
+  .wrap { padding: 0 16px; }
+  .sub { font-size: 16.5px; }
+  .search input { font-size: 18px; }
+  .area { font-size: 15.5px; padding: 9px 15px; }
+  .area .n { font-size: 13.5px; }
+  .seg button, .toggle { font-size: 15px; }
+  .seg button { padding: 7px 12px; }
+  .count { font-size: 15px; }
+  .tab { font-size: 15px; padding: 9px 12px; }
+  .quick-q { font-size: 17px; }
+  .qbtn { font-size: 16.5px; }
+  .qbtn small { font-size: 13.5px; }
+  .tags-row button { font-size: 15px; padding: 4px 6px; }
+
+  .grid { grid-template-columns: 1fr; }
+  .card { padding: 18px 18px 16px; gap: 10px; }
+  .card h3 { font-size: 18px; }
+  .card .by { font-size: 14px; }
+  .card p { font-size: 16.5px; }
+  .card .tags span { font-size: 14px; }
+  .badge { font-size: 13px; padding: 3px 10px; }
+  .btn { font-size: 15px; padding: 9px 14px; }
+  .fav { font-size: 22px; }
+
+  .recipe h3 { font-size: 20px; }
+  .recipe .d { font-size: 15px; }
+  .recipe li { padding-left: 36px; }
+  .recipe li .say { font-size: 15.5px; }
+  .recipe .inst-mark { font-size: 14px; }
+  .g-card { padding: 18px; }
+  .hint { font-size: 15px; }
+
+  .sheet-panel { padding: 24px 18px 40px; }
+  .d-head h2 { font-size: 24px; }
+  .d-head .by { font-size: 15px; }
+  .d-sec h4 { font-size: 15px; }
+  .say-box q { font-size: 18px; }
+  .steps li { margin-bottom: 8px; }
+  .chips span, .in-recipes button { font-size: 15px; }
+  .itabs button { font-size: 15px; padding: 8px 12px; }
+  .note-box { font-size: 15.5px; }
+  .cmd code { font-size: 14px; }
+  .copy { font-size: 14px; padding: 7px 12px; }
+
+  .qbox h3 { font-size: 18px; }
+  .opts button { font-size: 15.5px; padding: 9px 15px; }
+  .batch-head h3 { font-size: 20px; }
+  .batch-head span { font-size: 15px; }
+  .suggest button { font-size: 15px; }
+  .toast { font-size: 15.5px; }
+  .foot { font-size: 15px; }
+}
