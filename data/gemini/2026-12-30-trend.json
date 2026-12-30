@@ -1,0 +1,401 @@
+{
+ "collected_by": "Claude (GitHub 인기 검색)",
+ "collected_at": "2026-12-30",
+ "kind": "trending",
+ "how": "python tools/find_trending.py — 최근 90일 안에 만든 저장소 중 별 많은 순, SKILL.md 확인",
+ "skills": [
+  {
+   "name": "popost",
+   "author": "PopostAI",
+   "url": "https://github.com/PopostAI/popost",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "marketing"
+   ],
+   "purpose": "틱톡·인스타·유튜브 링크를 넣으면 같은 형식으로 내 콘텐츠의 영상·카드뉴스를 다시 만듦",
+   "example": "이 릴스 링크 구성 그대로 우리 카페 신메뉴 영상으로 만들어 줘",
+   "stars": 13427,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 원본 영상 저작권은 직접 확인"
+  },
+  {
+   "name": "raea",
+   "author": "shinyobjectz",
+   "url": "https://github.com/shinyobjectz/raea",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "code"
+   ],
+   "purpose": "촬영본을 말 기준으로 자르고 그 위에 코드(Solid·Three.js)로 모션그래픽·3D를 얹어 내 GPU로 렌더",
+   "example": "clips 폴더 영상에서 군더더기 말 잘라내고 자막 모션 넣어 줘",
+   "stars": 8389,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "opengame",
+   "author": "nexu-io",
+   "url": "https://github.com/nexu-io/opengame",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code",
+    "video"
+   ],
+   "purpose": "게임·디자인 템플릿 스킬 수백 개 묶음 (카드뉴스·슬라이드·영상 템플릿, 미니게임 제작 등)",
+   "example": "opengame 스킬로 간단한 3D 미니게임 하나 만들어 줘",
+   "stars": 8111,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · Apache-2.0 라이선스 · 스킬이 376개라 필요한 것만 골라 설치"
+  },
+  {
+   "name": "explainer-video",
+   "author": "doorlessai",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "script"
+   ],
+   "purpose": "유명 유튜브 해설 채널 느낌의 3D·애니메이션 해설 영상을 Three.js 코드로 만듦 (AI 영상 비용 0원)",
+   "example": "블랙홀 원리를 3분짜리 3D 해설 영상으로 만들어 줘",
+   "stars": 7813,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스 · 템플릿 133개"
+  },
+  {
+   "name": "bob",
+   "author": "Bndrwe",
+   "url": "https://github.com/Bndrwe/bob",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code"
+   ],
+   "purpose": "짧은 스크립트로 3D 부품·장면을 모델링하고 렌더 (3D 프린팅 STL, GLB, 제품 사진)",
+   "example": "폰 거치대 3D 프린팅용 모델 만들어서 렌더 사진도 보여 줘",
+   "stars": 5060,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "nano-code2video",
+   "author": "NVlabs",
+   "url": "https://github.com/NVlabs/nanolize",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "code"
+   ],
+   "purpose": "엔비디아 연구팀의 코드→영상 스킬. 모션그래픽·셰이더·해설 애니메이션을 적은 토큰으로 한 번에 만듦",
+   "example": "정렬 알고리즘 비교를 30초 애니메이션으로 만들어 줘",
+   "stars": 4536,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · Apache-2.0 라이선스 · NVIDIA 연구소 저장소"
+  },
+  {
+   "name": "nb3-live2d-studio",
+   "author": "Misakago",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "video"
+   ],
+   "purpose": "캐릭터 그림 한 장으로 웹에서 움직이는 Live2D 캐릭터와 얼굴 추적 스튜디오를 만듦",
+   "example": "이 캐릭터 설정화로 표정 따라 움직이는 Live2D 만들어 줘",
+   "stars": 4260,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · AGPL-3.0 라이선스 · AGPL 라이선스 주의"
+  },
+  {
+   "name": "ex-ussr-kinship-research",
+   "author": "DenisSergeevitch",
+   "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 조사",
+   "areas": [
+    "research"
+   ],
+   "purpose": "옛 소련·러시아 제국 지역 족보 조사 — 교회 기록·병적·이주 기록으로 근거를 이어 가계도 작성",
+   "example": "고려인 할아버지 기록을 이 정보로 찾아봐 줘",
+   "stars": 3877,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스 · 살아 있는 사람 추적은 하지 않음"
+  },
+  {
+   "name": "sprite-stacking",
+   "author": "danielwh2",
+   "url": "https://github.com/danielwh2/ply2d",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code"
+   ],
+   "purpose": "픽셀아트를 겹쳐 쌓아 돌릴 수 있는 가짜 3D 스프라이트를 만듦 (게임 소품·차량)",
+   "example": "탑뷰 게임용으로 돌아가는 픽셀아트 자동차 만들어 줘",
+   "stars": 3293,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "muse4ai",
+   "author": "andrew-babo",
+   "url": "https://github.com/andrew-babo/muse4ai",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "design",
+    "automation"
+   ],
+   "purpose": "내 PC에서 Meta Muse로 이미지·짧은 영상 생성, 기억을 가진 'AI 직원'에게 일 맡기기",
+   "example": "제품 B롤 영상 3개 Muse로 만들어 줘",
+   "stars": 2948,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스 · 무료 앱 · Muse 계정 필요"
+  },
+  {
+   "name": "vork",
+   "author": "voyager-so",
+   "url": "https://github.com/voyager-so/vork",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "design"
+   ],
+   "purpose": "Rust로 만든 빠른 3D·VFX·모션그래픽 엔진 — 제품 샷, 효과, 영상 렌더",
+   "example": "로고가 빛나며 나타나는 5초 인트로 영상 만들어 줘",
+   "stars": 2912,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "opentv",
+   "author": "nexu-io",
+   "url": "https://github.com/nexu-io/opentv",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "script"
+   ],
+   "purpose": "숏드라마·모션 코믹 템플릿 200여 개와 감독용 스킬 (액션 연출, 애니 키프레임 등)",
+   "example": "3화짜리 1분 숏드라마 콘티부터 짜 줘",
+   "stars": 2893,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · Apache-2.0 라이선스"
+  },
+  {
+   "name": "blender-anything",
+   "author": "TiElixir",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design"
+   ],
+   "purpose": "폰으로 찍은 영상으로 방·가게·물건을 실제 크기 그대로 블렌더 3D로 재현",
+   "example": "이 방 촬영 영상으로 블렌더 모델이랑 평면도 만들어 줘",
+   "stars": 2827,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "stringers",
+   "author": "komako-workshop",
+   "url": "https://github.com/komako-workshop/stringers",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 코딩",
+   "areas": [
+    "code",
+    "marketing",
+    "design"
+   ],
+   "purpose": "1인 모바일 앱 개발 전 과정 — 화면 디자인, 결제 화면, 앱스토어 최적화, 홍보 영상, 심사 거절 대응",
+   "example": "가계부 앱 결제 화면이랑 앱스토어 스크린샷 문구 만들어 줘",
+   "stars": 2607,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "hire-your-mck",
+   "author": "brianlee0113",
+   "url": "https://github.com/brianlee0113/hire-your-mck",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 문서",
+   "areas": [
+    "docs",
+    "research"
+   ],
+   "purpose": "컨설팅식 PPT — 핵심 메시지 제목, 슬라이드당 한 메시지, 편집 가능한 차트, 숫자마다 출처",
+   "example": "신사업 진출 여부를 판단하는 20장짜리 임원 보고 덱 만들어 줘",
+   "stars": 2559,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스 · 전 맥킨지 컨설턴트가 만듦 (회사와 무관)"
+  },
+  {
+   "name": "rust-best-practices",
+   "author": "morganlinton",
+   "url": "https://github.com/morganlinton/BeautifulRust",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 코딩",
+   "areas": [
+    "code"
+   ],
+   "purpose": "관용적인 Rust 코드 작성·리뷰·다른 언어에서 옮기기 (스킬 3개 + clippy 설정)",
+   "example": "이 파이썬 스크립트를 Rust로 옮겨 줘",
+   "stars": 2395,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "code-animation-prompts",
+   "author": "XiaoyeCodes",
+   "url": "https://github.com/XiaoyeCodes/code-animation-prompts",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "design"
+   ],
+   "purpose": "코드 애니메이션 스타일 341가지 프롬프트와 참고 이미지로 HTML 동영상 만들기",
+   "example": "수묵화 스타일로 회사 소개 애니메이션 만들어 줘",
+   "stars": 2250,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 설명이 중국어"
+  },
+  {
+   "name": "scrolltide-ai-studio",
+   "author": "scrolltide",
+   "url": "https://github.com/scrolltide/ai-studio-skill",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "code",
+    "marketing"
+   ],
+   "purpose": "스크롤하면 움직이는 웹사이트(스크롤 영상, 패럴랙스, 그려지는 선) 제작, 폰·PC 화면 확인까지",
+   "example": "스크롤하면 제품이 돌아가는 랜딩 페이지 만들어 줘",
+   "stars": 2247,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소"
+  },
+  {
+   "name": "vibe-knowledge-film",
+   "author": "HeyChengC",
+   "url": "https://github.com/HeyChengC/vibe-knowledge-film",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 영상",
+   "areas": [
+    "video",
+    "script",
+    "learn"
+   ],
+   "purpose": "내레이션 없이 자막 한 줄과 그림으로 개념을 설명하는 2~5분 지식 영상을 코드로 제작",
+   "example": "'복리'를 그림으로 보여 주는 3분 지식 영상 만들어 줘",
+   "stars": 2173,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · 설명이 중국어 · 16:9 가로 영상만"
+  },
+  {
+   "name": "p-accept",
+   "author": "mikutyan4",
+   "url": "https://github.com/mikutyan4/P-Accept",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 조사",
+   "areas": [
+    "research",
+    "writing"
+   ],
+   "purpose": "논문 초안의 학회(NeurIPS·ICLR 등) 채택 확률을 지난 채택 논문과 비교해 추정",
+   "example": "이 논문 초안 ICLR 붙을 확률이랑 약한 부분 알려 줘",
+   "stars": 2014,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "claymation",
+   "author": "fournarin",
+   "url": "https://github.com/fournarin/claymation",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "video"
+   ],
+   "purpose": "찰흙 스톱모션 느낌의 3D 장면·영상·웹페이지 제작, 사진이나 그림을 찰흙 버전으로",
+   "example": "아이가 그린 고양이 그림을 찰흙 애니메이션으로 만들어 줘",
+   "stars": 1970,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  },
+  {
+   "name": "youtube-research-skills",
+   "author": "TubeLabHQ",
+   "url": "https://github.com/TubeLabHQ/youtube-research-skills",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 마케팅",
+   "areas": [
+    "marketing",
+    "research",
+    "script"
+   ],
+   "purpose": "유튜브 조사 스킬 19개 — 터진 영상 찾기, 틈새 주제, 경쟁 채널, 댓글 분석, 제목·썸네일, 수익화 위험",
+   "example": "내 채널 분야에서 요즘 조회수 튀는 영상들 찾아서 공통점 정리해 줘",
+   "stars": 1870,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스 · TubeLab MCP 필요 · 일부 기능 유료"
+  },
+  {
+   "name": "line-art-animation",
+   "author": "JDhruv14",
+   "url": "https://github.com/JDhruv14/line-art-animation",
+   "source": "커뮤니티",
+   "group": "요즘 뜨는 · 디자인",
+   "areas": [
+    "design",
+    "video"
+   ],
+   "purpose": "얇은 펜선 그림의 사람·동물이 걷고 반응하는 SVG 애니메이션, 낮밤이 바뀌는 장면",
+   "example": "가게 앞 거리에 사람들 걸어다니는 펜선 애니메이션 만들어 줘",
+   "stars": 1824,
+   "trending": true,
+   "note": "Claude가 2026-12-30 저장소에서 SKILL.md 확인 · 최근 3개월 안에 만든 저장소 · MIT 라이선스"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "nekodrop",
+   "url": "https://github.com/zheznanohana/nekodrop",
+   "reason": "윈도우 AirDrop 프로그램의 개발용 스킬 — 일반 작업용 스킬 아님"
+  },
+  {
+   "name": "OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "reason": "태블릿에 macOS 올리기 · 펌웨어 역설계 — 사이트 분야와 안 맞고 위험"
+  },
+  {
+   "name": "DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "reason": "화면 조종 프로그램 설치 안내뿐인 스킬"
+  },
+  {
+   "name": "video-code-studio",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "reason": "남의 영상 역설계·고충실도 복제 중심 — 저작권 위험"
+  }
+ ]
+}

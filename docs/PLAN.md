@@ -67,6 +67,7 @@
 ### 5단계 — 운영 (매주)
 - [x] 🔥 요즘 뜨는 스킬 1회차 (2026-11-29, 27개) — `data/gemini/2026-11-29-trend.json`
 - [x] 🔥 요즘 뜨는 스킬 2회차 (2026-12-07, 26개) — `data/gemini/2026-12-07-trend.json` · 첫 화면 🔥 버튼은 가장 최근 회차만, 지난 회차는 ★ 배지만
+- [x] 🔥 요즘 뜨는 스킬 3회차 (2026-12-30, 23개 · 4개 뺌) — `data/gemini/2026-12-30-trend.json` · 영상·3D·디자인 스킬이 많음
 - [ ] 매주 1회 요즘 뜨는 스킬 갱신: `python tools/find_trending.py` → 후보(`data/trending_candidates.json`)에서 골라 `data/gemini/YYYY-MM-DD-trend.json` 작성 (항목에 `stars` 숫자, 파일에 `"kind": "trending"`) → 빌드 → 푸시
 - [ ] 매주 1회 제미나이 수집 회차 추가 → 빌드 → 푸시
 - [ ] 직접 만든 스킬(resale-listing 등)은 '내 스킬'로 시트에 추가
